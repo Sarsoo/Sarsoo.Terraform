@@ -20,5 +20,5 @@ public class ResourceChange
     public string? Deposed { get; set; }
     public ChangeRepresentation? Change { get; set; }
 
-    public Reason ActionReason { get; set; }
+    public Reason ActionReason { get; set; } = Reason.Unknown;
 }

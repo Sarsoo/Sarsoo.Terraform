@@ -23,4 +23,10 @@
       <ProjectReference Include="..\Sarsoo.Terraform\Sarsoo.Terraform.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <Content Include="Fixtures\**\*">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Content>
+    </ItemGroup>
+
 </Project>
