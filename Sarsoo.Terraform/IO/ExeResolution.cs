@@ -15,7 +15,7 @@ public static class ExeResolution
         {
             if (Path.GetDirectoryName(exe) == String.Empty)
             {
-                foreach (string test in (Environment.GetEnvironmentVariable("PATH") ?? "").Split(';'))
+                foreach (string test in (Environment.GetEnvironmentVariable("PATH") ?? "").Split(':'))
                 {
                     string path = test.Trim();
                     if (!String.IsNullOrEmpty(path) && File.Exists(path = Path.Combine(path, exe)))
